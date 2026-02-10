@@ -129,6 +129,8 @@ Common applications:
 
 * Scales nicely to large chemical datasets
 
+---
+
 3. Support Vector Machine (SVM)
 What it is
 
@@ -190,6 +192,8 @@ Strong theoretical guarantees
 
 Performs well with molecular fingerprints
 
+---
+
 Side-by-side comparison (drug discovery context)
 
 
@@ -199,4 +203,25 @@ Model | Interpretability | Handles Nonlinearity | Data Size | Typical Use
 Logistic Regression | High | ❌ | Small–medium | Baselines, early filtering
 Random Forest | Medium | ✅ | Medium–large | QSAR, ADMET, screening
 SVM | Low–medium | ✅ (kernels) | Small–medium | High-accuracy classifiers
+
+
+How they fit into a real drug discovery pipeline
+
+A typical workflow might look like:
+
+* Logistic Regression
+
+> * Fast filtering of huge libraries
+
+* Random Forest or SVM
+
+> * More accurate activity & toxicity prediction
+
+* Docking / Molecular Dynamics
+
+> * Structural validation
+
+* Wet-lab experiments
+
+> * Final confirmation
 
