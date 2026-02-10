@@ -5,11 +5,11 @@ Here we explain what ML models are used in drug discovery, what each method is a
 
 Logistic Regression is a statistical classification model used to predict a binary outcome (e.g., yes/no, active/inactive).
 
-It models the probability that an input belongs to a class using a sigmoid (logistic) function
+* It models the probability that an input belongs to a class using a sigmoid (logistic) function
 
-Output is a value between 0 and 1, interpreted as a probability
+* Output is a value between 0 and 1, interpreted as a probability
 
-Despite the name, it’s used for classification, not regression
+* Despite the name, it’s used for classification, not regression
 
 ### Simple intuition:
 
@@ -17,13 +17,13 @@ Despite the name, it’s used for classification, not regression
 
 ### Key characteristics
 
-Linear decision boundary
+* Linear decision boundary
 
-Fast to train
+* Fast to train
 
-Easy to interpret (coefficients show feature importance)
+* Easy to interpret (coefficients show feature importance)
 
-Works best when the relationship between features and outcome is roughly linear
+* Works best when the relationship between features and outcome is roughly linear
 
 ### Use in drug discovery
 
@@ -31,43 +31,43 @@ Logistic Regression is often used as a baseline or screening model.
 
 Common applications:
 
-Activity prediction
+1. Activity prediction
 
-Predict whether a compound is active vs inactive against a biological target
+* Predict whether a compound is active vs inactive against a biological target
 
-Inputs: molecular descriptors (MW, logP, HBD/HBA, fingerprints)
+* Inputs: molecular descriptors (MW, logP, HBD/HBA, fingerprints)
 
-ADMET classification
+2. ADMET classification
 
-Toxic vs non-toxic
+* Toxic vs non-toxic
 
-Permeable vs non-permeable
+* Permeable vs non-permeable
 
-CYP inhibitor vs non-inhibitor
+* CYP inhibitor vs non-inhibitor
 
-Early-stage filtering
+3. Early-stage filtering
 
-Quickly screen millions of compounds
+* Quickly screen millions of compounds
 
-Remove low-probability candidates early to save resources
+* Remove low-probability candidates early to save resources
 
 ### Why it’s useful
 
-Highly interpretable → chemists can see why a compound is predicted active
+* Highly interpretable → chemists can see why a compound is predicted active
 
-Good when data is limited
+* Good when data is limited
 
-Often used to benchmark more complex models
+* Often used to benchmark more complex models
 
 ---
 2. Random Forest
 ### What it is
 
-Random Forest is an ensemble learning method based on many decision trees.
+* Random Forest is an ensemble learning method based on many decision trees.
 
-Each tree is trained on a random subset of data and features
+* Each tree is trained on a random subset of data and features
 
-Final prediction is made by majority vote (classification) or averaging (regression)
+* Final prediction is made by majority vote (classification) or averaging (regression)
 
 Reduces overfitting compared to a single decision tree
 
@@ -77,15 +77,15 @@ Reduces overfitting compared to a single decision tree
 
 ### Key characteristics
 
-Handles nonlinear relationships well
+* Handles nonlinear relationships well
 
-Robust to noise
+* Robust to noise
 
-Works well with high-dimensional data
+* Works well with high-dimensional data
 
-Provides feature importance estimates
+* Provides feature importance estimates
 
-Less interpretable than Logistic Regression, but more powerful
+* Less interpretable than Logistic Regression, but more powerful
 
 ### Use in drug discovery
 
@@ -93,39 +93,39 @@ Random Forest is one of the most popular ML models in cheminformatics.
 
 Common applications:
 
-QSAR modeling
+1. QSAR modeling
 
-Predict biological activity (IC₅₀, EC₅₀, Ki)
+* Predict biological activity (IC₅₀, EC₅₀, Ki)
 
-Can model complex structure–activity relationships
+* Can model complex structure–activity relationships
 
-Virtual screening
+2. Virtual screening
 
-Rank large compound libraries by likelihood of activity
+* Rank large compound libraries by likelihood of activity
 
-Used before expensive docking or wet-lab experiments
+* Used before expensive docking or wet-lab experiments
 
-ADMET prediction
+3. ADMET prediction
 
-Toxicity
+* Toxicity
 
-Solubility
+* Solubility
 
-Metabolic stability
+* Metabolic stability
 
-hERG inhibition
+* hERG inhibition
 
-Feature analysis
+4. Feature analysis
 
-Identify which molecular descriptors matter most
+* Identify which molecular descriptors matter most
 
-Helps medicinal chemists optimize compounds
+* Helps medicinal chemists optimize compounds
 
 ### Why it’s useful
 
-Strong performance with minimal tuning
+* Strong performance with minimal tuning
 
-Handles mixed feature types well
+* Handles mixed feature types well
 
-Scales nicely to large chemical datasets
+* Scales nicely to large chemical datasets
 
