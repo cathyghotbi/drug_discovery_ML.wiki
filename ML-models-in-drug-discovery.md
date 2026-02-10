@@ -325,3 +325,46 @@ Can it be used?
 * Filtering out non-CNS compounds early
 
 ➡️ This is usually the go-to model in practice.
+
+---
+
+## Support Vector Machine (SVM)
+Can it be used?
+
+✅ Yes — and often very accurately
+
+### Why it works well
+
+* Excellent in high-dimensional spaces
+
+* Molecular fingerprints + RBF kernel = strong performance
+
+* Finds clean separation between BBB+ and BBB− compounds
+
+### Limitations
+
+* Sensitive to hyperparameters
+
+* Less interpretable than Random Forest
+
+* Slower to train on very large datasets
+
+### When SVM is preferred
+
+* Smaller, high-quality datasets
+
+* Benchmarking or academic studies
+
+* When maximizing accuracy matters more than interpretability
+
+---
+
+Direct comparison for BBB permeability
+
+
+Model | Suitable for BBB? | Why / Why not
+-- | -- | --
+Logistic Regression | ⚠️ Limited | Too linear for BBB complexity
+Random Forest | ✅ Excellent | Handles nonlinear descriptor interactions
+SVM | ✅ Very good | Strong separation in high-dimensional space
+
