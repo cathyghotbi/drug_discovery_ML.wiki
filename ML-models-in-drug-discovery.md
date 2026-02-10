@@ -1,7 +1,7 @@
 Here we explain what ML models are used in drug discovery, what each method is and how it works, then how it’s applied in drug discovery, with concrete examples so it doesn’t stay abstract.
 
 ## 1. Logistic Regression
-What it is
+### What it is
 
 Logistic Regression is a statistical classification model used to predict a binary outcome (e.g., yes/no, active/inactive).
 
@@ -11,6 +11,17 @@ Output is a value between 0 and 1, interpreted as a probability
 
 Despite the name, it’s used for classification, not regression
 
-Simple intuition:
+### Simple intuition:
 
 “Given these molecular features, how likely is this compound to be active?”
+
+### Key characteristics
+
+Linear decision boundary
+
+Fast to train
+
+Easy to interpret (coefficients show feature importance)
+
+Works best when the relationship between features and outcome is roughly linear
+
