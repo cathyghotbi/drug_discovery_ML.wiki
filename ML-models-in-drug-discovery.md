@@ -60,7 +60,72 @@ Good when data is limited
 Often used to benchmark more complex models
 
 ---
+2. Random Forest
+### What it is
 
+Random Forest is an ensemble learning method based on many decision trees.
 
+Each tree is trained on a random subset of data and features
 
+Final prediction is made by majority vote (classification) or averaging (regression)
+
+Reduces overfitting compared to a single decision tree
+
+### Simple intuition:
+
+“Ask hundreds of slightly different decision trees and trust the consensus.”
+
+### Key characteristics
+
+Handles nonlinear relationships well
+
+Robust to noise
+
+Works well with high-dimensional data
+
+Provides feature importance estimates
+
+Less interpretable than Logistic Regression, but more powerful
+
+### Use in drug discovery
+
+Random Forest is one of the most popular ML models in cheminformatics.
+
+Common applications:
+
+QSAR modeling
+
+Predict biological activity (IC₅₀, EC₅₀, Ki)
+
+Can model complex structure–activity relationships
+
+Virtual screening
+
+Rank large compound libraries by likelihood of activity
+
+Used before expensive docking or wet-lab experiments
+
+ADMET prediction
+
+Toxicity
+
+Solubility
+
+Metabolic stability
+
+hERG inhibition
+
+Feature analysis
+
+Identify which molecular descriptors matter most
+
+Helps medicinal chemists optimize compounds
+
+### Why it’s useful
+
+Strong performance with minimal tuning
+
+Handles mixed feature types well
+
+Scales nicely to large chemical datasets
 
