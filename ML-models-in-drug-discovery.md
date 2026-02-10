@@ -25,3 +25,42 @@ Easy to interpret (coefficients show feature importance)
 
 Works best when the relationship between features and outcome is roughly linear
 
+### Use in drug discovery
+
+Logistic Regression is often used as a baseline or screening model.
+
+Common applications:
+
+Activity prediction
+
+Predict whether a compound is active vs inactive against a biological target
+
+Inputs: molecular descriptors (MW, logP, HBD/HBA, fingerprints)
+
+ADMET classification
+
+Toxic vs non-toxic
+
+Permeable vs non-permeable
+
+CYP inhibitor vs non-inhibitor
+
+Early-stage filtering
+
+Quickly screen millions of compounds
+
+Remove low-probability candidates early to save resources
+
+### Why it’s useful
+
+Highly interpretable → chemists can see why a compound is predicted active
+
+Good when data is limited
+
+Often used to benchmark more complex models
+
+---
+
+
+
+
