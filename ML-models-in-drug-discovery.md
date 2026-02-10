@@ -209,19 +209,119 @@ How they fit into a real drug discovery pipeline
 
 A typical workflow might look like:
 
-* Logistic Regression
+1. Logistic Regression
 
-> * Fast filtering of huge libraries
+* Fast filtering of huge libraries
 
-* Random Forest or SVM
+2. Random Forest or SVM
 
-> * More accurate activity & toxicity prediction
+* More accurate activity & toxicity prediction
 
-* Docking / Molecular Dynamics
+3. Docking / Molecular Dynamics
 
-> * Structural validation
+* Structural validation
 
-* Wet-lab experiments
+4. Wet-lab experiments
 
-> * Final confirmation
+* Final confirmation
 
+---
+
+
+## The problem: Predicting BBB permeability
+
+Blood–Brain Barrier (BBB) permeability is typically framed as:
+
+* Classification: BBB+ vs BBB−
+or
+
+* Regression: logBB (brain/plasma concentration ratio)
+
+It depends on nonlinear interactions between molecular properties:
+
+* Lipophilicity (logP)
+
+* Molecular weight
+
+* Polar surface area (PSA)
+
+* H-bond donors/acceptors
+
+* Flexibility
+
+* Transporter interactions (e.g., P-gp)
+
+This complexity matters when choosing a model.
+
+
+---
+
+## Logistic Regression
+Can it be used?
+
+✅ Yes, but with limitations.
+
+### Why it’s not ideal
+
+* Assumes a linear relationship between descriptors and BBB permeability
+
+* BBB penetration depends on thresholds and interactions (e.g., PSA and lipophilicity together)
+
+* Struggles with complex molecular fingerprints
+
+### When it does make sense
+
+* As a baseline model
+
+* When using a small set of interpretable descriptors
+
+* When you want clear rules like:
+
+“High PSA decreases BBB permeability”
+
+### Typical role
+
+* Early screening
+
+* Interpretability-focused studies
+
+---
+
+## Random Forest ⭐ (Most commonly used)
+Can it be used?
+
+✅ Yes — and very effectively
+
+### Why it works well for BBB prediction
+
+* Captures nonlinear relationships
+
+* Handles descriptor interactions automatically
+
+* Robust to noisy experimental BBB data
+
+* Works well with:
+
+* * Physicochemical descriptors
+
+* * Molecular fingerprints
+
+* Performs well even when features are correlated
+
+### Practical advantages
+
+* No need for extensive feature engineering
+
+* Can rank feature importance (e.g., PSA > MW > logP)
+
+* Scales to large compound libraries
+
+### Typical role
+
+* Primary BBB permeability predictor
+
+* Virtual screening for CNS drug candidates
+
+* Filtering out non-CNS compounds early
+
+➡️ This is usually the go-to model in practice.
