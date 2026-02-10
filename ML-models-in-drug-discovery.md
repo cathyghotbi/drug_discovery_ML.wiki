@@ -95,31 +95,31 @@ Common applications:
 
 1. QSAR modeling
 
-* Predict biological activity (IC₅₀, EC₅₀, Ki)
+* * Predict biological activity (IC₅₀, EC₅₀, Ki)
 
-* Can model complex structure–activity relationships
+* * Can model complex structure–activity relationships
 
 2. Virtual screening
 
-* Rank large compound libraries by likelihood of activity
+* * Rank large compound libraries by likelihood of activity
 
-* Used before expensive docking or wet-lab experiments
+* * Used before expensive docking or wet-lab experiments
 
 3. ADMET prediction
 
-* Toxicity
+* * Toxicity
 
-* Solubility
+* * Solubility
 
-* Metabolic stability
+* * Metabolic stability
 
-* hERG inhibition
+* * hERG inhibition
 
 4. Feature analysis
 
-* Identify which molecular descriptors matter most
+* * Identify which molecular descriptors matter most
 
-* Helps medicinal chemists optimize compounds
+* * Helps medicinal chemists optimize compounds
 
 ### Why it’s useful
 
@@ -166,31 +166,31 @@ Common applications:
 
 1. Compound classification
 
-* Active vs inactive compounds
+* * Active vs inactive compounds
 
-* Binding vs non-binding molecules
+* * Binding vs non-binding molecules
 
 2. Target selectivity prediction
 
-* Predict whether a compound binds selectively to one target over another
+* * Predict whether a compound binds selectively to one target over another
 
 3. Toxicity and safety modeling
 
-* Carcinogenic vs non-carcinogenic
+* * Carcinogenic vs non-carcinogenic
 
-* Mutagenicity prediction
+* * Mutagenicity prediction
 
 4. Small, high-quality datasets
 
-* Especially useful when experimental data is scarce
+* * Especially useful when experimental data is scarce
 
 Why it’s useful
 
-Excellent accuracy with limited data
+* Excellent accuracy with limited data
 
-Strong theoretical guarantees
+* Strong theoretical guarantees
 
-Performs well with molecular fingerprints
+* Performs well with molecular fingerprints
 
 ---
 
@@ -211,19 +211,19 @@ A typical workflow might look like:
 
 1. Logistic Regression
 
-* Fast filtering of huge libraries
+* * Fast filtering of huge libraries
 
 2. Random Forest or SVM
 
-* More accurate activity & toxicity prediction
+* * More accurate activity & toxicity prediction
 
 3. Docking / Molecular Dynamics
 
-* Structural validation
+* * Structural validation
 
 4. Wet-lab experiments
 
-* Final confirmation
+* * Final confirmation
 
 ---
 
@@ -367,4 +367,32 @@ Model | Suitable for BBB? | Why / Why not
 Logistic Regression | ⚠️ Limited | Too linear for BBB complexity
 Random Forest | ✅ Excellent | Handles nonlinear descriptor interactions
 SVM | ✅ Very good | Strong separation in high-dimensional space
+
+---
+
+## What researchers typically do
+
+In real BBB studies, you’ll often see:
+
+* Random Forest as the main predictive model
+
+* SVM as a competing or complementary model
+
+* Logistic Regression as a baseline or interpretability check
+
+Sometimes predictions are ensembled for better robustness.
+
+## Bottom line
+
+If you had to pick one:
+
+👉 Random Forest
+because BBB permeability:
+
+* Is driven by nonlinear molecular properties
+
+* Has noisy experimental labels
+
+* Requires robustness and scalability
+
 
