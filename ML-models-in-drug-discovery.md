@@ -129,3 +129,74 @@ Common applications:
 
 * Scales nicely to large chemical datasets
 
+3. Support Vector Machine (SVM)
+What it is
+
+SVM is a powerful supervised learning algorithm that finds the optimal separating boundary between classes.
+
+* It maximizes the margin between classes
+
+* Uses kernel functions to model nonlinear relationships
+
+* Only a subset of points (support vectors) define the decision boundary
+
+Simple intuition:
+
+“Find the cleanest possible boundary that best separates actives from inactives.”
+
+Key characteristics
+
+* Very effective in high-dimensional spaces
+
+* Works well with small-to-medium datasets
+
+* Can model complex nonlinear patterns via kernels (RBF, polynomial)
+
+* Sensitive to parameter choice
+
+* Less scalable for very large datasets
+
+Use in drug discovery
+
+SVMs have been widely used, especially before deep learning became common.
+
+Common applications:
+
+1. Compound classification
+
+* Active vs inactive compounds
+
+* Binding vs non-binding molecules
+
+2. Target selectivity prediction
+
+* Predict whether a compound binds selectively to one target over another
+
+3. Toxicity and safety modeling
+
+* Carcinogenic vs non-carcinogenic
+
+* Mutagenicity prediction
+
+4. Small, high-quality datasets
+
+* Especially useful when experimental data is scarce
+
+Why it’s useful
+
+Excellent accuracy with limited data
+
+Strong theoretical guarantees
+
+Performs well with molecular fingerprints
+
+Side-by-side comparison (drug discovery context)
+
+
+
+Model | Interpretability | Handles Nonlinearity | Data Size | Typical Use
+-- | -- | -- | -- | --
+Logistic Regression | High | ❌ | Small–medium | Baselines, early filtering
+Random Forest | Medium | ✅ | Medium–large | QSAR, ADMET, screening
+SVM | Low–medium | ✅ (kernels) | Small–medium | High-accuracy classifiers
+
