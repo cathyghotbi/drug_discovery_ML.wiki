@@ -251,3 +251,45 @@ to:
 In research and industry, the second one is the only acceptable result.
 
 
+Train / Validation / Test & Cross-Validation Workflow
+Total Dataset (100%)
+┌───────────────────────────────────────────┐
+│                                           │
+│                BBBP Data                  │
+│                                           │
+└───────────────────────────────────────────┘
+                   │
+                   │ Split 80% / 20%
+                   ▼
+       ┌─────────────────────────┐    ┌─────────────────┐
+       │ Training + Validation   │    │  Held-out Test  │
+       │        80%              │    │      20%        │
+       └─────────────────────────┘    └─────────────────┘
+                   │
+                   │ Split 80% / 20%
+                   ▼
+       ┌───────────────┐   ┌─────────────────┐
+       │ Training Set  │   │ Validation Set  │
+       │   64% total   │   │    16% total   │
+       └───────────────┘   └─────────────────┘
+                   │
+                   │ 5-Fold Cross-Validation (CV)
+                   │ Only on Training Set
+                   ▼
+        ┌───────────────────────────┐
+        │ Model Selection & Tuning  │
+        └───────────────────────────┘
+                   │
+                   │ Retrain final model
+                   │ on Training + Validation (80%)
+                   ▼
+       ┌───────────────────────────┐
+       │ Final Model Ready         │
+       └───────────────────────────┘
+                   │
+                   │ Evaluate on Held-Out Test Set (20%)
+                   ▼
+       ┌───────────────────────────┐
+       │ ROC-AUC, Confusion Matrix │
+       └───────────────────────────┘
+
