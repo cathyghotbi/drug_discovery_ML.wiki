@@ -252,6 +252,8 @@ In research and industry, the second one is the only acceptable result.
 
 
 Train / Validation / Test & Cross-Validation Workflow
+
+```
 Total Dataset (100%)
 ┌───────────────────────────────────────────┐
 │                                           │
@@ -293,3 +295,4 @@ Total Dataset (100%)
        │ ROC-AUC, Confusion Matrix │
        └───────────────────────────┘
 
+```
