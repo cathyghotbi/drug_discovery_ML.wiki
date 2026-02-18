@@ -15,7 +15,7 @@ This script implements a complete, research-grade training pipeline for predicti
 
 2. **SMILES to Features Conversion**
 
-   * Converts each SMILES string into a numeric molecular fingerprint vector using a custom featurization function (`smiles_to_features`).
+   * Converts each SMILES string into a numeric molecular fingerprint vector using a custom featurization function (`smiles_to_features` in old_train.py and `featurize_molecule` in train.py).
    * Invalid molecules are skipped.
    * Produces `X` (feature matrix) and `y` (label vector).
 
