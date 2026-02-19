@@ -47,7 +47,7 @@ These are often more informative in drug discovery.
 > Of all true actives, how many did we correctly find?
 
 [
-Recall = \frac{TP}{TP + FN}
+Recall = TP / (TP + FN)
 ]
 
 High recall → you miss fewer potential drug candidates.
@@ -59,7 +59,7 @@ High recall → you miss fewer potential drug candidates.
 > Of the compounds predicted active, how many are truly active?
 
 [
-Precision = \frac{TP}{TP + FP}
+Precision = TP / (TP + FP)
 ]
 
 High precision → fewer wasted lab experiments.
