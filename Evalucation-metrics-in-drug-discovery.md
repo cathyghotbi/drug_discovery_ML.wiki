@@ -195,7 +195,7 @@ These become very important when deciding which compounds to synthesize or test.
 ## Recall (Sensitivity) in BBBP
 
 [
-Recall = \frac{TP}{TP + FN}
+Recall = TP / (TP + FN)
 ]
 
 Interpretation:
