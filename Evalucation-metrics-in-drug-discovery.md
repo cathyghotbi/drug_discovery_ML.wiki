@@ -216,7 +216,7 @@ Low recall means:
 ## Precision in BBBP
 
 [
-Precision = \frac{TP}{TP + FP}
+Precision = TP / (TP + FP)
 ]
 
 Interpretation:
