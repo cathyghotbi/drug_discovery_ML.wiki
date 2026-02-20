@@ -201,4 +201,10 @@ In QSAR and drug discovery pipelines, **data validation is more important than m
 
 ---
 
+# Screenshot of the debugging results:
 
+
+<img width="489" height="346" alt="{0A052323-5A12-4D8F-866B-5B2FB595E239}" src="https://github.com/user-attachments/assets/8683f152-f9d3-41f3-be33-3724a897499d" />
+
+
+<img width="526" height="418" alt="{A77815D2-5DFF-4738-AA18-03269D401357}" src="https://github.com/user-attachments/assets/c86c3878-5494-4db9-b736-f072cc770d3e" />
