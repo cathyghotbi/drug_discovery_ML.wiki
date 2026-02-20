@@ -12,7 +12,24 @@ df = pd.read_csv(DATA_PATH)
 A breakpoint was placed after this line to verify data integrity before proceeding with feature engineering and model training.
 
 ---
+## Debug steps:
+In PyCharm Terminal: 
+```
+python -m pdb src/train.py
 
+(Pdb) b 60  # line of code:  df = pd.read_csv(DATA_PATH)
+(Pdb) c
+(Pdb) n
+(Pdb) p df.shape
+(Pdb) p DATA_PATH
+(Pdb) p os.path.exists(DATA_PATH)
+(Pdb) p df.columns
+(Pdb) p df.head()
+(Pdb) p df.isnull().sum()
+(Pdb) p df["p_np"].value_counts()
+(Pdb) p df["smiles"].duplicated().sum()
+```
+---
 ## 1️⃣ File Path Verification
 
 ```python
