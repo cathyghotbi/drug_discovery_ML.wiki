@@ -240,4 +240,11 @@ Transparency in preprocessing strengthens reproducibility and credibility.
 
 ---
 
+# Screenshot of debugging:
+
+<img width="455" height="490" alt="{C1673712-E023-43EC-8E7A-2561DA67AD61}" src="https://github.com/user-attachments/assets/e1f45123-7b6e-4195-bf7d-ed8f3dc0c34e" />
+
+
+
+---
 
