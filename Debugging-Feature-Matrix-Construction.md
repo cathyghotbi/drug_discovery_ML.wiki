@@ -386,17 +386,16 @@ Remember from the code, the last 8 values are:
 
 ```
 
-Index | Descriptor | Value | Meaning
--- | -- | -- | --
-1 | Molecular Weight | 294.8 | Medium-sized molecule
-2 | LogP | 3.267 | Moderately lipophilic
-3 | TPSA | 41.49 Å² | Low polarity
-4 | H-bond donors | 2 | Moderate
-5 | H-bond acceptors | 3 | Moderate
-6 | Rotatable bonds | 6 | Flexible
-7 | Ring count | 2 | Likely aromatic rings
-8 | Heavy atoms | 20 | Non-hydrogen atoms
-
+| Index | Descriptor       | Value        | Meaning               |
+| ----- | ---------------- | ------------ | --------------------- |
+| 1     | Molecular Weight | **294.8**    | Medium-sized molecule |
+| 2     | LogP             | **3.267**    | Moderately lipophilic |
+| 3     | TPSA             | **41.49 Å²** | Low polarity          |
+| 4     | H-bond donors    | **2**        | Moderate              |
+| 5     | H-bond acceptors | **3**        | Moderate              |
+| 6     | Rotatable bonds  | **6**        | Flexible              |
+| 7     | Ring count       | **2**        | Likely aromatic rings |
+| 8     | Heavy atoms      | **20**       | Non-hydrogen atoms    |
 
 ```
 
