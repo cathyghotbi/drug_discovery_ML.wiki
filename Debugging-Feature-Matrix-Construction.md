@@ -16,6 +16,7 @@ A breakpoint was placed immediately after these lines to verify feature integrit
 ---
 # Debug steps:
 ## In PyCharm Terminal:
+```
 (Pdb) b 108
 (Pdb) b 109
 
@@ -35,6 +36,7 @@ A breakpoint was placed immediately after these lines to verify feature integrit
 (Pdb) p X[0][:10]
 (Pdb) p X[:, :2048].mean()
 (Pdb) p len(set(map(tuple, X)))
+```
 ---
 
 # 1️⃣ Shape Validation
