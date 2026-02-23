@@ -460,6 +460,88 @@ np.float64(0.020851932243133888)
 ✔ Not all-zero vectors
 ✔ Not saturated with ones
 
+
+### More details
+Here we are inspecting global fingerprint statistics.
+
+```
+X[:, :2048]
+```
+* : → all molecules
+* :2048 → only the fingerprint part
+* So this selects the Morgan fingerprint bits only (not descriptors)
+
+Then:
+
+```
+.mean()
+```
+
+Computes the mean across all entries in that fingerprint matrix.
+Since fingerprints are 0/1 values:
+The mean = fraction of bits that are ON (1)
+
+📊 What 0.02085 Means
+The average value is:
+
+```
+0.02085 ≈ 2.085%
+```
+
+That means:
+On average, about 2.1% of fingerprint bits are set to 1.
+
+🧪 Interpret Chemically
+We are using:
+* Morgan fingerprint
+* radius = 2
+* nBits = 2048
+
+Morgan fingerprints are sparse by design.
+
+For a typical drug-like molecule:
+* Only a small number of circular substructures exist
+* So only a small number of bits are activated
+
+Having ~2% bits active is completely normal.
+
+🧠 What Does That Mean Per Molecule?
+Since there are 2048 bits:
+2048 × 0.02085 ≈ 42.7 bits
+
+So each molecule activates roughly:
+~40–45 fingerprint bits
+
+That is very realistic for drug-like molecules.
+
+| Mean    | Interpretation                |
+| ------- | ----------------------------- |
+| ~0.0001 | Something broken (too sparse) |
+| ~0.5    | Broken fingerprint generation |
+| ~1.0    | Completely wrong              |
+| ~0.02   | ✅ Normal                      |
+
+
+
+🌲 Why This Matters for Random Forest
+Random Forest works very well with:
+* Sparse binary inputs
+* High-dimensional fingerprints
+* Nonlinear structure-property relationships
+
+2% density means:
+* Trees can split meaningfully
+* No extreme feature explosion
+* No degenerate fingerprints
+
+🧠 Subtle Advanced Insight
+If fingerprint density were:
+* Too low → model underfits
+* Too high → fingerprints too general / hash collisions
+Our data density is in the sweet spot.
+
+Morgan fingerprints are correctly generated and sparsely populated (~2% active bits), which is chemically and computationally appropriate for QSAR modeling.
+
 ---
 
 # 7️⃣ Duplicate Feature Vectors
