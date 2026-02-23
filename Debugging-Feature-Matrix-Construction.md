@@ -17,8 +17,8 @@ A breakpoint was placed immediately after these lines to verify feature integrit
 # Debug steps:
 ## In PyCharm Terminal:
 ```
-(Pdb) b 108
-(Pdb) b 109
+(Pdb) b 108  # X = np.array(X)
+(Pdb) b 109  # y = np.array(y)
 
 (Pdb) c
 (Pdb) n
