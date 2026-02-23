@@ -408,22 +408,13 @@ Does the chemistry make sense?
 
 Typical BBB-friendly ranges:
 
-```
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Property | Preferred Range
--- | --
-MW | < 450
-LogP | 2–4
-TPSA | < 70 Å²
-HBD | ≤ 3
-HBA | ≤ 7
-
-</body></html><!--EndFragment-->
-</body>
-</html>
-```
+| Property | Preferred Range |
+| -------- | --------------- |
+| MW       | < 450           |
+| LogP     | 2–4             |
+| TPSA     | < 70 Å²         |
+| HBD      | ≤ 3             |
+| HBA      | ≤ 7             |
 
 Our molecule:
 * MW = 294 → good
