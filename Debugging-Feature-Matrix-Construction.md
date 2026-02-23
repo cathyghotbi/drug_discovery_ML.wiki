@@ -1,7 +1,7 @@
-
 ---
 
 # Debugging Feature Matrix Construction
+This section documents the debugging and validation steps performed immediately after Feature Matrix Construction in train.py.
 
 ## (`X = np.array(X)` / `y = np.array(y)`)
 
@@ -13,7 +13,28 @@ y = np.array(y)
 ```
 
 A breakpoint was placed immediately after these lines to verify feature integrity before dataset splitting and model training.
+---
+# Debug steps:
+## In PyCharm Terminal:
+(Pdb) b 108
+(Pdb) b 109
 
+(Pdb) c
+(Pdb) n
+(Pdb) n
+(Pdb) p X.shape
+(Pdb) p y.shape
+(Pdb) p X.shape[1]
+(Pdb) p len(df)
+(Pdb) p len(X)
+(Pdb) p len(df) - len(X)
+(Pdb) p np.isnan(X).any()
+(Pdb) p np.unique(y)
+(Pdb) p np.bincount(y)
+(Pdb) p y[0]
+(Pdb) p X[0][:10]
+(Pdb) p X[:, :2048].mean()
+(Pdb) p len(set(map(tuple, X)))
 ---
 
 # 1️⃣ Shape Validation
