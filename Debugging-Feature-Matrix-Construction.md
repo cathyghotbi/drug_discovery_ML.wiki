@@ -122,6 +122,60 @@ np.False_
 
 This is critical because NaNs would break `RandomForestClassifier`.
 
+What it means step by step:
+
+X → feature matrix
+In drug discovery, this usually contains molecular descriptors (e.g., molecular weight, logP, number of H-bond donors, fingerprints, etc.).
+
+np.isnan(X) → Checks every value in X
+It returns True wherever a value is NaN (Not a Number).
+
+.any() → Checks if any value in the matrix is NaN.
+
+np.False_ → Result
+There are no NaN values in descriptor matrix.
+
+🧪 In Drug Discovery Context
+
+When building a machine learning model (e.g., a Random Forest classifier to predict activity):
+
+We calculate molecular descriptors for compounds.
+
+These descriptors form matrix X.
+
+We train a classifier like:
+
+RandomForestClassifier()
+
+Machine learning models in scikit-learn generally:
+
+❌ Do NOT accept NaN values (unless explicitly handled)
+
+Will crash if NaNs are present
+
+So this debug line confirms:
+
+✅ Our molecular descriptor matrix is clean
+✅ No missing descriptor values
+✅ Safe to train our Random Forest
+
+🌲 Why This Matters for Random Forest
+
+Even though Random Forest models are robust:
+
+They cannot train properly if NaNs are present (unless we remove them first).
+
+NaNs often come from:
+
+* * Failed descriptor calculations
+
+* * Division by zero
+
+* * Invalid molecular structures
+
+* * 3D descriptors when geometry fails
+
+So this check is a sanity validation step before model training.
 ---
 
 # 4️⃣ Label Integrity
