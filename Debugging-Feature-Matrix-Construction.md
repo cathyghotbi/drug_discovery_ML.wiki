@@ -191,6 +191,77 @@ After removing 11 failed molecules, class imbalance remains consistent with orig
 ✔ No label corruption
 ✔ No unintended class removal
 
+
+🔍 What This Means
+* y → label vector (biological activity, toxicity, etc.)
+* np.unique(y) → returns all unique values present in y
+* array([0, 1]) → dataset contains exactly two classes: 0 (Inactive compound) and 1 (Active compound)
+
+🧪 In Drug Discovery Context
+In a Random Forest classifier workflow:
+* X → Molecular descriptors
+* y → Biological outcome
+
+So this debug line confirms:
+* ✅ We are solving a binary classification problem
+* ✅ Both classes exist in our dataset
+* ✅ Labels are encoded numerically (good for scikit-learn)
+
+🌲 Why This Matters for Random Forest
+A RandomForestClassifier expects:
+* Classification labels (not continuous values)
+* At least 2 classes
+
+If we had seen:
+* array([1]) → ❌ Only one class → model cannot train
+* array([0, 1, 2]) → Multi-class problem
+Continuous values like [0.1, 2.3, 5.6] → would need RandomForestRegressor instead
+
+🔬 What This Confirms in Pipeline
+* ✅ X has no NaNs
+* ✅ y has exactly two classes
+* ✅ Data format is valid for binary classification
+
+That means dataset is structurally ready for: RandomForestClassifier().**fit**(X, y)
+
+```
+(Pdb) p np.bincount(y)
+array([ 479, 1560])
+```
+🔍 What This Means
+np.bincount(y) counts how many samples belong to each class index:
+* 479 → number of samples with label 0
+* 1560 → number of samples with label 1
+
+So dataset has:
+* Class 0: 479 compounds
+* Class 1: 1560 compounds
+* Total: 2039 compounds
+
+🧪 In Drug Discovery Terms
+If:
+0 = inactive
+1 = active
+Then we have many more actives than inactives.
+
+📊 Is This Imbalanced?
+Yes — moderately.
+
+Let’s compute proportions:
+* 479 / 2039 ≈ 23%
+* 1560 / 2039 ≈ 77%
+
+So the ratio is roughly:
+1 : 3.25
+
+That’s class imbalance.
+
+🌲 Why This Matters for Random Forest
+A RandomForestClassifier will try to minimize overall error. With imbalance:
+* The model may prefer predicting the majority class (1)
+* Accuracy can look artificially high
+* Minority class performance may suffer
+
 ---
 
 # 5️⃣ Feature–Label Alignment
