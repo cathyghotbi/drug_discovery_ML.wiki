@@ -567,6 +567,68 @@ Total samples: **2039**
 ⚠ Not necessarily a problem
 ⚠ But worth documenting for research transparency
 
+
+### Step by Step
+
+map(tuple, X)
+
+* X is a NumPy array of shape (2039, 2056)
+* NumPy arrays aren’t hashable, so convert each row (molecule’s feature vector) into a tuple
+* This makes each molecule representable as a hashable object for a set
+
+set(...)
+* Creates a Python set of unique tuples
+* Duplicates are removed automatically
+
+len(...)
+* Counts how many unique feature vectors there are
+
+
+len(set(...)) = 2012
+* The dataset has 2039 molecules
+* Only 2012 unique feature vectors
+* 2039 – 2012 = 27 duplicates
+
+
+🧪 Interpretation in QSAR / BBBP Context
+Some molecules have identical fingerprints + descriptors
+Possible reasons:
+* Duplicate molecules in dataset (same SMILES repeated)
+* Different molecules mapping to same fingerprint (hash collision)
+* Molecules with identical 2D descriptors and fingerprints
+
+27 duplicates out of 2039 → ~1.3%
+* Very small fraction
+* Not a major issue for training Random Forest
+
+🧠 Why This Matters
+Duplicate molecules can slightly inflate performance if not accounted for
+* If duplicates end up split across training and test, test performance may be slightly optimistic
+
+Random Forest is robust to duplicates
+* Duplicates don’t break the algorithm
+* But one might want to remove duplicates for cleaner evaluation
+
+Fingerprint collisions are rare for 2048-bit Morgan fingerprints
+* Some collisions are inevitable with high-dimensional hashing
+* 27 duplicates in 2039 molecules is realistic
+
+The dataset is mostly unique → ✅ good
+---
+
+🧾 Dataset QC & Sanity Report (X and y)
+
+| Check                               | What You Did              | Result                                    | Interpretation                                                                                                  |
+| ----------------------------------- | ------------------------- | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| **NaN values in X**                 | `np.isnan(X).any()`       | `False`                                   | ✅ No missing values. All fingerprints and descriptors were successfully computed. Safe for scikit-learn models. |
+| **Binary classification check**     | `np.unique(y)`            | `[0, 1]`                                  | ✅ Target is binary (0 = non-permeable, 1 = BBB-permeable). Correct for Random Forest.                           |
+| **Class counts / imbalance**        | `np.bincount(y)`          | `[479, 1560]`                             | ⚠ Moderate imbalance (~1:3.25). Needs consideration in evaluation (ROC-AUC good, or class weighting).           |
+| **First molecule label**            | `y[0]`                    | `1`                                       | ✅ Label matches BBB permeability.                                                                               |
+| **First molecule fingerprint bits** | `X[0][:10]`               | `[0., 1., 0., ...]`                       | ✅ Fingerprints are binary (0/1). Sparse, working as expected.                                                   |
+| **First molecule descriptors**      | `X[0][-8:]`               | `[294.802, 3.267, 41.49, 2, 3, 6, 2, 20]` | ✅ Chemically realistic. MW, LogP, TPSA, HBD/HBA in BBB-permeable range. Features align with label.              |
+| **Fingerprint sparsity**            | `X[:, :2048].mean()`      | `0.02085` (~2.1%)                         | ✅ Fingerprints are sparse. ~40–45 bits set per molecule. Normal for drug-like molecules.                        |
+| **Feature uniqueness**              | `len(set(map(tuple, X)))` | `2012 / 2039`                             | ⚠ Small fraction (~1.3%) of duplicates. Acceptable; model robust to duplicates.                                 |
+
 ---
 
 # 8️⃣ Summary of Feature Matrix Validation
