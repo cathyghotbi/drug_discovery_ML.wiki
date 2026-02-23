@@ -136,44 +136,31 @@ np.False_ → Result
 There are no NaN values in descriptor matrix.
 
 🧪 In Drug Discovery Context
-
 When building a machine learning model (e.g., a Random Forest classifier to predict activity):
-
-We calculate molecular descriptors for compounds.
-
-These descriptors form matrix X.
-
-We train a classifier like:
-
-RandomForestClassifier()
+* We calculate molecular descriptors for compounds.
+* These descriptors form matrix X.
+* We train a classifier like: RandomForestClassifier()
 
 Machine learning models in scikit-learn generally:
-
-❌ Do NOT accept NaN values (unless explicitly handled)
-
-Will crash if NaNs are present
+* ❌ Do NOT accept NaN values (unless explicitly handled)
+* Will crash if NaNs are present
 
 So this debug line confirms:
 
-✅ Our molecular descriptor matrix is clean
-✅ No missing descriptor values
-✅ Safe to train our Random Forest
+* ✅ Our molecular descriptor matrix is clean
+* ✅ No missing descriptor values
+* ✅ Safe to train our Random Forest
 
 🌲 Why This Matters for Random Forest
 
-Even though Random Forest models are robust:
-
-They cannot train properly if NaNs are present (unless we remove them first).
+Even though Random Forest models are robust, they cannot train properly if NaNs are present (unless we remove them first).
 
 NaNs often come from:
+* Failed descriptor calculations
+* Division by zero
+* Invalid molecular structures
+* 3D descriptors when geometry fails
 
-* * Failed descriptor calculations
-
-* * Division by zero
-
-* * Invalid molecular structures
-
-* * 3D descriptors when geometry fails
 
 So this check is a sanity validation step before model training.
 ---
