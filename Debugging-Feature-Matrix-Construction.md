@@ -385,6 +385,7 @@ Remember from the code, the last 8 values are:
 🔬 Let’s Interpret Each Value
 
 ```
+
 Index | Descriptor | Value | Meaning
 -- | -- | -- | --
 1 | Molecular Weight | 294.8 | Medium-sized molecule
@@ -395,6 +396,8 @@ Index | Descriptor | Value | Meaning
 6 | Rotatable bonds | 6 | Flexible
 7 | Ring count | 2 | Likely aromatic rings
 8 | Heavy atoms | 20 | Non-hydrogen atoms
+
+
 ```
 
 We previously saw:
