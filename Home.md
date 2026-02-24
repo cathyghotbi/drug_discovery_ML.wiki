@@ -2,7 +2,7 @@
 
 ## 📚 Wiki Pages
 
-- [[Debugging Data Loading]]
+- [[Debugging Data Loading (df = pd.read_csv(DATA_PATH))]]
 - [[Debugging Feature Matrix Construction]]
 - [[Evaluation metrics in drug discovery]]
 - [[ML models in drug discovery]]
