@@ -208,13 +208,13 @@ Everything is consistent.
 
 The pipeline is behaving exactly as expected:
 
-✅ RDKit parsing works
-✅ Morgan fingerprint correct size
-✅ Sparse fingerprint realistic
-✅ Descriptors chemically meaningful
-✅ Feature vector correct length
-✅ No NaNs
-✅ No shape errors
+* ✅ RDKit parsing works
+* ✅ Morgan fingerprint correct size
+* ✅ Sparse fingerprint realistic
+* ✅ Descriptors chemically meaningful
+* ✅ Feature vector correct length
+* ✅ No NaNs
+* ✅ No shape errors
 
 This is **clean feature engineering**.
 
