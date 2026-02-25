@@ -361,11 +361,21 @@ So:
 This is completely fine for Random Forest.
 
 
-Now let's look at the physicochemical descriptor part of the feature vector.
+Now let's look at the physicochemical descriptor part of the feature vector (the first three)
 ```
 (Pdb) p X[0][-8:]
 array([294.802,   3.267,  41.49 ,   2.   ,   3.   ,   6.   ,   2.   ,
         20.   ])
+
+(Pdb) p X[1][-8:]
+array([360.325,   4.635,  29.54 ,   0.   ,   3.   ,   9.   ,   1.   ,
+        23.   ])
+
+(Pdb) p X[2][-8:] 
+array([361.373,   1.544,  75.01 ,   1.   ,   6.   ,   2.   ,   4.   ,
+        26.   ])
+
+
 ```
 
 Remember from the code, the last 8 values are:
@@ -480,6 +490,7 @@ Then:
 Computes the mean across all entries in that fingerprint matrix.
 Since fingerprints are 0/1 values:
 The mean = fraction of bits that are ON (1)
+The mean() function from Python's statistics module is used to calculate the arithmetic average of numeric values
 
 📊 What 0.02085 Means
 The average value is:
