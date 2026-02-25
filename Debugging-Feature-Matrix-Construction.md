@@ -487,10 +487,10 @@ Then:
 .mean()
 ```
 
-Computes the mean across all entries in that fingerprint matrix.
-Since fingerprints are 0/1 values:
-The mean = fraction of bits that are ON (1)
-The mean() function from Python's statistics module is used to calculate the arithmetic average of numeric values
+* Computes the mean across all entries in that fingerprint matrix.
+* Since fingerprints are 0/1 values:
+* The mean = fraction of bits that are ON (1)
+* The mean() function from Python's statistics module is used to calculate the arithmetic average of numeric values
 
 📊 What 0.02085 Means
 The average value is:
