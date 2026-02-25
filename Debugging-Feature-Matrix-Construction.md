@@ -587,6 +587,9 @@ map(tuple, X)
 * NumPy arrays aren’t hashable, so convert each row (molecule’s feature vector) into a tuple
 * This makes each molecule representable as a hashable object for a set
 
+* NumPy arrays aren’t hashable,  so you can’t use a NumPy array as a key in a dictionary or as an element in a set in Python.
+* This is because NumPy arrays (from NumPy) are mutable — their contents can change. In Python, only immutable objects can be hashable.
+
 set(...)
 * Creates a Python set of unique tuples
 * Duplicates are removed automatically
