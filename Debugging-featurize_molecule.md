@@ -253,3 +253,8 @@ This can slightly improve model quality.
 ---
 
 
+# screenshot of the debugging:
+
+<img width="958" height="493" alt="{06D643C5-A520-4128-B990-425D4A20F77C}" src="https://github.com/user-attachments/assets/bb53fe41-8f57-4a03-8575-8e9c17cf11d0" />
+
+
