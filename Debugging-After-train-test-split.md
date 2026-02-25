@@ -163,7 +163,7 @@ Total = 1631
 ### Class imbalance:
 
 [
-\frac{1248}{1631} ≈ 76.5%
+1248 / 1631 ≈ 76.5%
 ]
 
 So ~76% positives, ~24% negatives.
