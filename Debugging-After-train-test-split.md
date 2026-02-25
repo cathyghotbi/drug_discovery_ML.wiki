@@ -135,8 +135,8 @@ So final proportions relative to full dataset:
 
 Exactly what the comments describe.
 
-1631 + 408 = 2039 
-1304 + 327 = 1631
+* 1631 + 408 = 2039 ; ((Train + Val) + held-out test  = whole dataset)
+* 1304 + 327 = 1631 ; Train + Val
 
 Pipeline split logic is correct.
 
