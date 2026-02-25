@@ -274,5 +274,23 @@ Overall debugging shows:
 ✔ No NaNs observed
 ✔ Class imbalance handled correctly
 
+---
+
+
+
+## Screenshot of result
+
+
+
+
+<img width="523" height="458" alt="{565B311B-EC04-41B9-BE3C-BE6ECBEA6201}" src="https://github.com/user-attachments/assets/01727c01-1fb0-41d6-9065-f37a6984a159" />
+
+
+<img width="319" height="273" alt="{6BF7B711-3C9B-40AB-B504-65FCD423E6C4}" src="https://github.com/user-attachments/assets/39b18310-b993-4b3e-b02c-ffbb5ac8d4a3" />
+
+
+
+
+
 
 
