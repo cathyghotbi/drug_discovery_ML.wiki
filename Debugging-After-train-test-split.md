@@ -249,7 +249,7 @@ Since:
 A dumb classifier predicting all 1’s would get:
 
 [
-76% \text{ accuracy}
+76%  accuracy
 ]
 
 That’s why we’re using:
