@@ -50,7 +50,7 @@ This is just like linear regression.
 Then it passes ( z ) through the **sigmoid function**:
 
 [
-\sigma(z) = \frac{1}{1 + e^{-z}}
+sigma(z) = 1 / (1 + e^{-z})
 ]
 
 The sigmoid converts any number into a value between **0 and 1**.
