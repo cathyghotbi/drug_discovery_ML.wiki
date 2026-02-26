@@ -7,6 +7,7 @@
 - [[Random Forest]]
 - [[Classification and Regression]]
 - [[Supervised vs Unsupervised Learning]]
+- [[Decision Tree]]
 
 ### Training
 - [[train and test data split to avoid data leakage]]
