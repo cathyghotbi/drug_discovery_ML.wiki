@@ -4,11 +4,15 @@
 
 ### ML Models and related concepts
 - [[ML models in drug discovery]]
+
 - [[Random Forest]]
 - [[Classification and Regression]]
 - [[Supervised vs Unsupervised Learning]]
 - [[Decision Tree]]
 - [[Overfitting]]
+
+- [[Logistic Regression]]
+
 
 ### Training
 - [[train and test data split to avoid data leakage]]
