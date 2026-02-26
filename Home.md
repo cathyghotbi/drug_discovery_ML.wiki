@@ -2,15 +2,18 @@
 
 ## 📚 Wiki Pages
 
-### ML Models and related concepts
+### ML Models
 - [[ML models in drug discovery]]
 - [[Random Forest]]
+- [[Logistic Regression]]
+
+## Ml Concepts
 - [[Classification and Regression]]
 - [[Supervised vs Unsupervised Learning]]
 - [[Decision Tree]]
 - [[Overfitting]]
-- [[Logistic Regression]]
 - [[Linear Relationship]]
+- [[Nonlinear Relationship]]
 
 
 ### Training
