@@ -10,6 +10,7 @@
 - [[Decision Tree]]
 - [[Overfitting]]
 - [[Logistic Regression]]
+- [[Linear Relationship]]
 
 
 ### Training
