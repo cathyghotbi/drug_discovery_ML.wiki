@@ -61,8 +61,8 @@ That value represents a **probability**.
 
 ### 3️⃣ Make Final Decision
 
-If probability ≥ 0.5 → Class 1
-If probability < 0.5 → Class 0
+* If probability ≥ 0.5 → Class 1
+* If probability < 0.5 → Class 0
 
 ---
 
