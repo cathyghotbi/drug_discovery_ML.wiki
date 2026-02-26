@@ -5,12 +5,12 @@
 ### ML Models
 - [[ML models in drug discovery]]
 - [[Random Forest]]
+- [[Decision Tree]]
 - [[Logistic Regression]]
 
-## Ml Concepts
+## ML Concepts
 - [[Classification and Regression]]
 - [[Supervised vs Unsupervised Learning]]
-- [[Decision Tree]]
 - [[Overfitting]]
 - [[Linear Relationship]]
 - [[Nonlinear Relationship]]
