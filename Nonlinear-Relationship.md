@@ -22,12 +22,12 @@ Some examples of nonlinear relationships:
 
 3. Logarithmic:
    [
-   y = \log(x)
+   y = log(x)
    ]
 
 4. Sigmoid (S-shaped):
    [
-   y = \frac{1}{1 + e^{-x}}
+   y = 1 / (1 + e^{-x})
    ]
 
 ---
