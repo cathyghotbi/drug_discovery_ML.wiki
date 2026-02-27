@@ -1,5 +1,6 @@
 
-# Debugging result After cross‐validation, **model trained with Random forest**:
+
+# Debugging result After cross‐validation for a model trained with Random forest:
 
 ```
 PS C:\Users\Cathy\PycharmProjects\pythonProject1\drug_discovery_ML> python -m pdb src/train.py
