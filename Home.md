@@ -23,8 +23,11 @@
 
 ### Evaluation
 - [[Evaluation metrics in drug discovery]]
+
+### Evaluation concepts
 - [[Cross‐validation]]
 - [[Mean and Standard Deviation]]
+- [[Comparing Cross‐validation, Validation and Test Scores]]
 
 ### Debugging the code
 - [[Debugging Data Loading]]
