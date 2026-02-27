@@ -1,5 +1,5 @@
 
-# Debugging result
+# Debugging result After cross‐validation, model trained with Random forest:
 
 ```
 PS C:\Users\Cathy\PycharmProjects\pythonProject1\drug_discovery_ML> python -m pdb src/train.py
@@ -281,5 +281,123 @@ we are validating a correctly working research-grade pipeline.
 
 
 <img width="411" height="128" alt="{079DF5BB-1127-40FE-8349-F9C166889127}" src="https://github.com/user-attachments/assets/27cca16e-19e6-48d7-bafc-cd71b7f0e26f" />
+
+
+---
+
+
+
+
+# What Are Cross-Validation Scores?
+
+Code line:
+
+```python
+cv_scores = cross_val_score(model, X_train, y_train, cv=cv, scoring="roc_auc")
+```
+
+returns:
+
+```python
+array([0.89815574, 0.9242623 , 0.92110656, 0.90517102, 0.8769668 ])
+```
+
+These are the **ROC-AUC values from each fold** of 5-fold cross-validation.
+
+---
+
+# What Actually Happens Internally
+
+It is defined:
+
+```python
+cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+```
+
+This means:
+
+1. The training set (1304 samples) is split into **5 equal parts**
+2. The model trains 5 separate times
+3. Each time:
+
+   * 4 folds (~1043 samples) → training
+   * 1 fold (~261 samples) → validation
+4. ROC-AUC is computed on that held-out fold
+5. The score is stored
+
+So we get:
+
+| Fold | ROC-AUC |
+| ---- | ------- |
+| 1    | 0.898   |
+| 2    | 0.924   |
+| 3    | 0.921   |
+| 4    | 0.905   |
+| 5    | 0.877   |
+
+Those five numbers are the **cross-validation scores**.
+
+---
+
+# Why We Do This
+
+Instead of relying on **one single split**, cross-validation:
+
+* Tests the model on multiple unseen subsets
+* Reduces randomness
+* Gives a more reliable estimate of generalization
+* Detects instability
+
+---
+
+# What The Scores Tell
+
+### Mean:
+
+```python
+0.905
+```
+
+Average performance across folds.
+
+### Standard deviation:
+
+```python
+0.017
+```
+
+Variation between folds.
+
+Small std = stable model
+Large std = unstable model
+
+The std is small → good stability.
+
+---
+
+# Very Important Concept
+
+Cross-validation scores estimate:
+
+> “How well would this model perform on unseen data drawn from the same distribution as the training set?”
+
+But they are still computed **inside the training data**.
+
+That’s why we still have a final held-out test set.
+
+---
+
+# In Simple Terms
+
+Cross-validation scores are:
+
+> 5 mini-exams the model takes before the final exam.
+
+The test set is the final exam.
+
+---
+
+
+
 
 
