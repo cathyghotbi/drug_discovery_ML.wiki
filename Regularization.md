@@ -25,12 +25,12 @@ Loss regularized​=Loss original​ + Penalty
 
 ### 🔹 L1 Regularization (Lasso)
 
-* Penalty = sum of absolute values of weights: ( \lambda \sum |w_i| )
+* Penalty = sum of absolute values of weights: (λ∑∣wi​∣)
 * Encourages **sparsity** → some weights become exactly 0 → feature selection
 
 ### 🔹 L2 Regularization (Ridge)
 
-* Penalty = sum of squared weights: ( \lambda \sum w_i^2 )
+* Penalty = sum of squared weights: (λ∑wi2)
 * Encourages **small weights**, but rarely zero → smooths the model
 
 ### 🔹 Elastic Net
