@@ -39,8 +39,7 @@ array([294.802,   3.267,  41.49 ,   2.   ,   3.   ,   6.   ,   2.   ,
 
 ---
 
-
----
+# Interpretation of the debugging result
 
 # 🧪 1️⃣ The Molecule Object
 
