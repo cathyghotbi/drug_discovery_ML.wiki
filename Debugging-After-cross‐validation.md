@@ -47,6 +47,18 @@ StratifiedKFold(n_splits=5, random_state=42, shuffle=True)
 
 
 ```
+
+## Training result:
+```
+=================================
+Cross-Validation ROC-AUC (mean): 0.9051324815510657
+Cross-Validation ROC-AUC (std): 0.017106155923554387
+=================================
+Validation ROC-AUC: 0.921974025974026
+Training complete.
+
+```
+
 # Interpretation of the debugging result
 
 Let’s interpret each finding carefully and explain what it means statistically and structurally.
@@ -204,13 +216,13 @@ This is exactly what we want for QSAR classification.
 
 Everything in debugging output indicates:
 
-✔ Feature matrix dimensions correct
-✔ Labels aligned
-✔ Cross-validation working correctly
-✔ Fold sizes correct
-✔ No data leakage
-✔ Stable performance
-✔ Validation performance consistent with CV
+* ✔ Feature matrix dimensions correct
+* ✔ Labels aligned
+* ✔ Cross-validation working correctly
+* ✔ Fold sizes correct
+* ✔ No data leakage
+* ✔ Stable performance
+* ✔ Validation performance consistent with CV
 
 ---
 
@@ -268,5 +280,6 @@ we are validating a correctly working research-grade pipeline.
 <img width="641" height="462" alt="{C1365854-A155-47D0-8C50-12DBA81B98D2}" src="https://github.com/user-attachments/assets/3dabed85-8f2d-46c5-a698-f010f7b20f6e" />
 
 
+<img width="411" height="128" alt="{079DF5BB-1127-40FE-8349-F9C166889127}" src="https://github.com/user-attachments/assets/27cca16e-19e6-48d7-bafc-cd71b7f0e26f" />
 
 
