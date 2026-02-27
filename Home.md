@@ -13,6 +13,7 @@
 - [[Supervised vs Unsupervised Learning]]
 - [[Overfitting]]
 - [[Underfitting]]
+- [[Regularization]]
 - [[Linear Relationship]]
 - [[Nonlinear Relationship]]
 - [[Feature Engineering]]
