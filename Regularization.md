@@ -16,7 +16,7 @@ Regularization helps **balance fitting the data well and keeping the model simpl
 Regularization **adds a penalty term** to the loss function.
 
 [
-\text{Loss}*{\text{regularized}} = \text{Loss}*{\text{original}} + \text{Penalty}
+Loss regularized​=Loss original​ + Penalty
 ]
 
 ---
