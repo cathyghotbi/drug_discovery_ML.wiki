@@ -12,6 +12,7 @@
 - [[Classification and Regression]]
 - [[Supervised vs Unsupervised Learning]]
 - [[Overfitting]]
+- [[Underfitting]]
 - [[Linear Relationship]]
 - [[Nonlinear Relationship]]
 - [[Feature Engineering]]
