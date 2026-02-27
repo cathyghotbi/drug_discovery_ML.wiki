@@ -39,10 +39,10 @@ The score depends on the evaluation metric we choose:
 
 They help to:
 
-✔ Estimate how the model performs on unseen data
-✔ Detect overfitting
-✔ Compare different models fairly
-✔ Tune hyperparameters
+* ✔ Estimate how the model performs on unseen data
+* ✔ Detect overfitting
+* ✔ Compare different models fairly
+* ✔ Tune hyperparameters
 
 A model with:
 
