@@ -398,7 +398,50 @@ The test set is the final exam.
 
 ---
 
+# comparing cross-validation, validation and test scores:
 
 
+Here is the **short, clean summary** of comparing cross-validation, validation and test scores:::
+
+---
+
+### 1️⃣ Cross-Validation Score
+
+* Computed using only **X_train (1304 samples)**
+* Model is trained 5 times on different splits
+* Gives **average performance estimate**
+* Used to check **stability and generalization during training**
+
+👉 In our case: **~0.905 ± 0.017**
+
+---
+
+### 2️⃣ Validation Score
+
+* Model trained once on full training set (1304 samples)
+* Evaluated on **X_val (327 samples)**
+* Used for **model selection / tuning**
+
+👉 In our case: **~0.922**
+
+---
+
+### 3️⃣ Test Score (not yet computed)
+
+* Model retrained on **train + validation (1631 samples)**
+* Evaluated on completely unseen **test set (20%)**
+* Used for **final, unbiased performance report**
+
+👉 This is the real final performance.
+
+---
+
+### One-Line Mental Model
+
+* Cross-validation = internal reliability check
+* Validation = tuning checkpoint
+* Test = final exam
+
+That’s the whole structure of the pipeline.
 
 
