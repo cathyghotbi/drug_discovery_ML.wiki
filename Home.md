@@ -23,6 +23,7 @@
 
 ### Evaluation
 - [[Evaluation metrics in drug discovery]]
+- [[Cross‐validation]]
 
 ### Debugging the code
 - [[Debugging Data Loading]]
