@@ -24,6 +24,7 @@
 - [[train and test data split to avoid data leakage]]
 
 ### Evaluation
+- [[Introduction to Evaluation Metrics]]
 - [[Evaluation metrics in drug discovery]]
 
 ### Evaluation concepts
