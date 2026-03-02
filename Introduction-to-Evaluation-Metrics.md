@@ -108,7 +108,7 @@ In drug discovery, EF at early percentages (e.g., EF1% or EF5%) is critical beca
 
 ---
 
-Decision flowchart (text-based guide)** to help you choose the right evaluation metric for machine learning in drug discovery.
+Decision flowchart (text-based guide) to help you choose the right evaluation metric for machine learning in drug discovery.
 
 # 🔬 Step 1: What type of prediction are you making?
 
@@ -133,7 +133,7 @@ Decision flowchart (text-based guide)** to help you choose the right evaluation 
 
 👉 This is a **classification task**
 
-### Step 2: Is your dataset imbalanced?
+# Step 2: Is your dataset imbalanced?
 
 (In drug discovery, it usually is — actives are rare.)
 
