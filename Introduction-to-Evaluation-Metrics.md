@@ -84,6 +84,7 @@ In drug discovery, EF at early percentages (e.g., EF1% or EF5%) is critical beca
 
 # Comparison table of key evaluation metrics used in machine learning for drug discovery
 
+
 | **Metric**                 | **Task Type**               | **What It Measures**                                  | **Strengths**                                     | **Limitations**                                                | **Best Used When**                                   |
 | -------------------------- | --------------------------- | ----------------------------------------------------- | ------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------- |
 | **Accuracy**               | Classification              | Overall proportion of correct predictions             | Simple and intuitive                              | Misleading with imbalanced datasets (common in drug discovery) | Dataset is balanced and class distribution is even   |
@@ -97,6 +98,13 @@ In drug discovery, EF at early percentages (e.g., EF1% or EF5%) is critical beca
 | **RMSE**                   | Regression                  | Square root of MSE (error in original units)          | Easier interpretation than MSE                    | Still sensitive to outliers                                    | QSAR and binding affinity prediction                 |
 | **MAE**                    | Regression                  | Average absolute prediction error                     | More robust to outliers                           | Less sensitive to large deviations                             | Want stable average error estimate                   |
 
+
+## Quick Selection Guide:
+* Virtual screening (rare actives): PR-AUC + Enrichment Factor
+* General classification (balanced data): ROC-AUC + F1
+* Cost-sensitive hit identification: Precision or Recall (depending on priority)
+* QSAR / affinity prediction: RMSE + MAE
+* Early-stage prioritization: Enrichment Factor (e.g., EF1%)
 
 ---
 
