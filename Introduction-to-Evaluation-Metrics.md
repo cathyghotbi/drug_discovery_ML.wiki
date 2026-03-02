@@ -108,3 +108,123 @@ In drug discovery, EF at early percentages (e.g., EF1% or EF5%) is critical beca
 
 ---
 
+Decision flowchart (text-based guide)** to help you choose the right evaluation metric for machine learning in drug discovery.
+
+# 🔬 Step 1: What type of prediction are you making?
+
+## ➤ A) Continuous value (e.g., IC₅₀, pIC₅₀, binding affinity, solubility)
+
+👉 This is a **regression task**
+
+**Ask yourself:**
+
+* Do large prediction errors need to be heavily penalized?
+  → Use **RMSE** (and optionally MSE)
+
+* Do you want a robust average error less sensitive to outliers?
+  → Use **MAE**
+
+* Publishing QSAR results?
+  → Report **RMSE + MAE** together (standard practice)
+
+---
+
+## ➤ B) Active vs Inactive (binary classification)
+
+👉 This is a **classification task**
+
+### Step 2: Is your dataset imbalanced?
+
+(In drug discovery, it usually is — actives are rare.)
+
+---
+
+### ✅ If data is **balanced**
+
+* Want overall performance?
+  → **Accuracy**
+
+* Want threshold-independent performance?
+  → **ROC-AUC**
+
+* Want balance between precision and recall?
+  → **F1 Score**
+
+---
+
+### ⚠️ If data is **imbalanced (common case)**
+
+Now ask:
+
+#### 1️⃣ Are actives rare (<10%)?
+
+Yes →
+
+* Use **PR-AUC** (more informative than ROC-AUC)
+* Also report **F1 Score**
+
+---
+
+#### 2️⃣ Is experimental validation expensive?
+
+Yes →
+
+* Prioritize **Precision**
+  (You want fewer false positives)
+
+---
+
+#### 3️⃣ Is missing a true active unacceptable?
+
+Yes →
+
+* Prioritize **Recall**
+  (You want fewer false negatives)
+
+---
+
+# 🔬 Step 3: Are you ranking compounds for screening?
+
+👉 This is a **virtual screening / prioritization task**
+
+Ask:
+
+* Can you experimentally test only the top 1–5% of compounds?
+
+Yes →
+
+* Use **Enrichment Factor (EF1%, EF5%)**
+* Also report **PR-AUC**
+
+Early enrichment is usually more important than global metrics like ROC-AUC in this case.
+
+---
+
+# 🎯 Practical Recommendations by Scenario
+
+| Scenario                                       | Recommended Metrics |
+| ---------------------------------------------- | ------------------- |
+| QSAR model predicting pIC₅₀                    | RMSE + MAE          |
+| Large-scale virtual screening                  | PR-AUC + EF1%       |
+| Toxicity classification (rare toxic compounds) | PR-AUC + Recall     |
+| Hit confirmation with limited budget           | Precision + F1      |
+| Balanced bioactivity dataset                   | ROC-AUC + F1        |
+
+---
+
+# 🧠 Key Insight for Drug Discovery
+
+In real-world drug discovery:
+
+* Datasets are usually **imbalanced**
+* Testing compounds is **expensive**
+* Early hit identification is **critical**
+
+So in practice, the most informative metrics are often:
+
+> **PR-AUC + Enrichment Factor + F1**
+
+---
+
+
+---
