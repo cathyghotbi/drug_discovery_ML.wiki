@@ -225,6 +225,80 @@ So in practice, the most informative metrics are often:
 > **PR-AUC + Enrichment Factor + F1**
 
 ---
+# Confusion matrix
+The confusion matrix absolutely belongs in model evaluation for drug discovery. The reason it wasn’t in the previous list is that a confusion matrix is not a single summary metric like F1 or ROC-AUC — it’s a diagnostic table from which many of those metrics are derived.
 
+🔎 What Is a Confusion Matrix?
+
+For binary classification (e.g., Active vs Inactive compounds), a confusion matrix is a 2×2 table:
+
+|                     | Predicted Active    | Predicted Inactive  |
+| ------------------- | ------------------- | ------------------- |
+| **Actual Active**   | True Positive (TP)  | False Negative (FN) |
+| **Actual Inactive** | False Positive (FP) | True Negative (TN)  |
+
+From these four numbers, we compute:
+* * Accuracy
+* * Precision
+* * Recall (Sensitivity)
+* * Specificity
+* * F1 Score
+* * Balanced Accuracy
+
+So the confusion matrix is the foundation of most classification metrics.
+
+---
+
+🧪 Why It’s Especially Important in Drug Discovery
+
+Drug discovery datasets are often highly imbalanced (e.g., 1% actives, 99% inactives). In such cases:
+
+* * A model might show 99% accuracy
+* * But the confusion matrix may reveal it predicted zero actives
+
+Without looking at the confusion matrix, you can completely misunderstand model performance.
+
+It helps you directly see:
+* * How many actives were missed (FN)
+* * How many false leads you’ll test (FP)
+
+Whether the model is biased toward the majority class
+
+🎯 Why It Wasn’t Listed Like the Others
+
+Metrics like:
+
+* * F1
+* * ROC-AUC
+* * PR-AUC
+* * Enrichment Factor
+
+are single-number summaries used to compare models easily.
+
+A confusion matrix, in contrast:
+* * Depends on a specific threshold
+* * Doesn’t give a single score
+* * Is more diagnostic than comparative
+
+That’s why it’s often shown alongside metrics rather than listed as one.
+
+🚀 When You Should Always Report It
+* * You should include a confusion matrix when:
+* * You are publishing a classification model
+* * You are choosing a decision threshold
+* * You need to explain trade-offs to experimental collaborators
+* * You want transparency about model errors
+
+In applied drug discovery, showing the confusion matrix is often more informative to chemists and biologists than reporting ROC-AUC alone.
+
+🧠 Bottom Line
+
+The confusion matrix is not missing from list of evaluation metrics because it’s unimportant.
+
+It’s missing because:
+
+It is the source of many metrics, not a metric itself.
+
+And in practice, it should almost always be examined for classification tasks in drug discovery.
 
 ---
