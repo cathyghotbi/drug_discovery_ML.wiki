@@ -82,3 +82,21 @@ In drug discovery, EF at early percentages (e.g., EF1% or EF5%) is critical beca
 
 ---
 
+# Comparison table of key evaluation metrics used in machine learning for drug discovery
+
+| **Metric**                 | **Task Type**               | **What It Measures**                                  | **Strengths**                                     | **Limitations**                                                | **Best Used When**                                   |
+| -------------------------- | --------------------------- | ----------------------------------------------------- | ------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------- |
+| **Accuracy**               | Classification              | Overall proportion of correct predictions             | Simple and intuitive                              | Misleading with imbalanced datasets (common in drug discovery) | Dataset is balanced and class distribution is even   |
+| **Precision**              | Classification              | Proportion of predicted actives that are truly active | Reduces false positives (saves experimental cost) | Ignores missed actives (false negatives)                       | Experimental validation is expensive                 |
+| **Recall (Sensitivity)**   | Classification              | Proportion of true actives correctly identified       | Minimizes missed hits                             | May increase false positives                                   | Missing active compounds is costly                   |
+| **F1 Score**               | Classification              | Harmonic mean of precision and recall                 | Balances false positives and false negatives      | Doesn’t consider true negatives                                | Dataset is imbalanced and both errors matter         |
+| **ROC-AUC**                | Classification              | Overall class separability across thresholds          | Threshold-independent, widely used                | Can overestimate performance in highly imbalanced datasets     | Moderate imbalance; need global performance view     |
+| **PR-AUC**                 | Classification              | Trade-off between precision and recall                | Focuses on positive (active) class                | Harder to interpret than ROC-AUC                               | Actives are rare (e.g., virtual screening)           |
+| **Enrichment Factor (EF)** | Ranking / Virtual Screening | Early retrieval of actives in top-ranked compounds    | Directly reflects screening usefulness            | Depends on chosen cutoff (e.g., top 1%)                        | Only small fraction of compounds can be tested       |
+| **MSE**                    | Regression                  | Average squared prediction error                      | Penalizes large errors strongly                   | Sensitive to outliers                                          | Large prediction errors are particularly undesirable |
+| **RMSE**                   | Regression                  | Square root of MSE (error in original units)          | Easier interpretation than MSE                    | Still sensitive to outliers                                    | QSAR and binding affinity prediction                 |
+| **MAE**                    | Regression                  | Average absolute prediction error                     | More robust to outliers                           | Less sensitive to large deviations                             | Want stable average error estimate                   |
+
+
+---
+
