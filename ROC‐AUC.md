@@ -118,7 +118,7 @@ The **Area Under the Curve (AUC)** is exactly what it sounds like: the area unde
 Mathematically:
 
 [
-AUC = \int_0^1 TPR(FPR) , d(FPR)
+AUC=∫01 ​TPR(FPR)d(FPR)
 ]
 
 In practice, it’s computed numerically (often using the trapezoidal rule).
@@ -139,7 +139,7 @@ Interpretation:
 ROC-AUC has a powerful probabilistic meaning:
 
 [
-AUC = P(\text{model scores a random positive higher than a random negative})
+AUC = P(model scores a random positive higher than a random negative)
 ]
 
 In words:
@@ -222,3 +222,5 @@ In short:
 
 > ROC-AUC tells you how good your model is at ranking positives higher than negatives, independent of any single cutoff.
 
+
+<img width="410" height="395" alt="{14586373-50DF-493D-9A6E-B7C61F0EF21F}" src="https://github.com/user-attachments/assets/73eb1528-c545-4629-89d3-c1ae477b440c" />
