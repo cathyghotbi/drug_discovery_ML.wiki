@@ -188,3 +188,10 @@ The ROC curve evaluates a binary classifier by plotting **True Positive Rate vs 
 
 ---
 
+<img width="612" height="570" alt="image" src="https://github.com/user-attachments/assets/9a884c97-d95c-494a-bdb2-d4e202011526" />
+
+
+Photo from link:
+https://medium.com/computer-architecture-club/what-is-the-auc-roc-curve-47fbdcbf7a4a
+
+---
