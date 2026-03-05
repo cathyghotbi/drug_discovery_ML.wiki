@@ -26,6 +26,7 @@
 ### Evaluation
 - [[Introduction to Evaluation Metrics]]
 - [[Evaluation metrics in drug discovery]]
+- [[ROC curve]]
 - [[ROC‐AUC]]
 
 ### Evaluation concepts
