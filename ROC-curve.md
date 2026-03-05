@@ -42,10 +42,13 @@ However, this threshold can be changed. Different thresholds produce different n
 
 ROC analysis relies on values from a **confusion matrix**, which contains four outcomes:
 
-| Actual / Predicted | Positive            | Negative            |
+|                    | Predicted  Positive | Predicted Negative  |
 | ------------------ | ------------------- | ------------------- |
-| Positive           | True Positive (TP)  | False Negative (FN) |
-| Negative           | False Positive (FP) | True Negative (TN)  |
+| Actual Positive    | True Positive (TP)  | False Negative (FN) |
+| Actual  Negative   | False Positive (FP) | True Negative (TN)  |
+
+
+
 
 From these values we compute:
 
