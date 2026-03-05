@@ -54,7 +54,7 @@ From these values we compute:
 Also called **Sensitivity** or **Recall**.
 
 [
-TPR = \frac{TP}{TP + FN}
+TPR = TP/ (TP + FN)
 ]
 
 It measures **how many actual positive cases the model correctly identifies**.
@@ -67,7 +67,7 @@ If 80 out of 100 sick patients are detected, the TPR = 0.8.
 ### False Positive Rate (FPR)
 
 [
-FPR = \frac{FP}{FP + TN}
+FPR = FP / (FP + TN)
 ]
 
 It measures **how many negative cases are incorrectly predicted as positive**.
@@ -123,7 +123,7 @@ This line represents **random guessing**.
 A key summary statistic is the **AUC (Area Under the Curve)**.
 
 [
-AUC = \text{Area under ROC curve}
+AUC = Area under ROC curve
 ]
 
 Interpretation:
