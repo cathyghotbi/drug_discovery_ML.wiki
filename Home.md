@@ -2,6 +2,9 @@
 
 ## 📚 Wiki Pages
 
+### Visualization with Power BI
+- [[Visualization of the BBBP csv file]]
+
 ### ML Models
 - [[ML models in drug discovery]]
 - [[Random Forest]]
